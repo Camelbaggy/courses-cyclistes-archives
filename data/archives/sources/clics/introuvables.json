@@ -40,5 +40,11 @@
   "essais": 2,
   "motif": "structure inconnue",
   "regle": 2
+ },
+ "pages/mf-mz/index-mf-mz.html": {
+  "dernier_essai": "2026-11-29T14:34:10Z",
+  "essais": 1,
+  "motif": "structure inconnue",
+  "regle": 2
  }
 }

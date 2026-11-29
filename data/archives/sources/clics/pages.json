@@ -96,6 +96,14 @@
   "lu_le": "2026-11-26T15:48:24Z",
   "nb_coureurs": 12
  },
+ "pages/a/aasvold-kristian-aasvold-lorents-ola-1.html": {
+  "empreinte": "c57d63643e2fe4bc",
+  "lastmod": "2026-11-28T20:04:39+01:00",
+  "lastmod_lu": "2026-11-28T20:04:39+01:00",
+  "libelle": "ÅASVOLD Kristian - ÅASVOLD Lorents-Ola",
+  "lu_le": "2026-11-29T14:34:14Z",
+  "nb_coureurs": 2
+ },
  "pages/a/aasvold-kristian-aasvold-lorents-ola.html": {
   "empreinte": "23110a0dcd473cdb",
   "lastmod": "2026-01-24T18:37:09+01:00",
@@ -21039,6 +21047,33 @@
   "libelle": "MICHAELSEN Lars",
   "lu_le": "2026-11-28T14:32:28Z",
   "nb_coureurs": 1
+ },
+ "pages/m/michalon-marius-michaud-antoine.html": {
+  "empreinte": "32d944774d0e5fd6",
+  "lastmod": "2026-11-28T19:23:40+01:00",
+  "lastmod_lu": "2026-11-28T19:23:40+01:00",
+  "libelle": "MICHALON Marius - MICHAUD Antoine",
+  "lu_le": "2026-11-29T14:34:21Z",
+  "nb_coureurs": 30
+ },
+ "pages/m/michaud-bernard-michaud-jacques.html": {
+  "empreinte": "f18ea20662b5aa24",
+  "lastmod": "2026-11-28T19:33:53+01:00",
+  "lastmod_lu": "2026-11-28T19:33:53+01:00",
+  "libelle": "MICHAUD Bernard - MICHAUD Jacques",
+  "lu_le": "2026-11-29T14:34:24Z",
+  "nb_coureurs": 11
+ },
+ "pages/m/michaud-jean-michaud-yoann.html": {
+  "empreinte": "0aa97436348db442",
+  "lastmod": "2026-11-28T19:41:50+01:00",
+  "lastmod_lu": "2026-11-28T19:41:50+01:00",
+  "libelle": "MICHAUD Jean - MICHAUD Yoann",
+  "lu_le": "2026-11-29T14:34:17Z",
+  "nb_coureurs": 22
+ },
+ "pages/mf-mz/index-mf-mz.html": {
+  "lastmod": "2026-11-28T20:48:00+01:00"
  },
  "pages/q-r/-rault-anthony-rault-dominique.html": {
   "empreinte": "fe18cb05f2d22676",
