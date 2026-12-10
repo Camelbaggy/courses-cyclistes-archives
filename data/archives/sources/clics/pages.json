@@ -26219,5 +26219,45 @@
   "libelle": "SCOFET Matteo - SCOTSON Miles",
   "lu_le": "2026-12-09T19:27:25Z",
   "nb_coureurs": 25
+ },
+ "pages/s/scott-scottez-rene.html": {
+  "empreinte": "b365bfffde92b6e8",
+  "lastmod": "2026-12-09T23:19:47+01:00",
+  "lastmod_lu": "2026-12-09T23:19:47+01:00",
+  "libelle": "SCOTT - SCOTTEZ René",
+  "lu_le": "2026-12-10T21:22:36Z",
+  "nb_coureurs": 24
+ },
+ "pages/s/scotti-fausto-scrivanti-vittorio.html": {
+  "empreinte": "5af841d980f4cd83",
+  "lastmod": "2026-12-09T23:32:50+01:00",
+  "lastmod_lu": "2026-12-09T23:32:50+01:00",
+  "libelle": "SCOTTI Fausto - SCRIVANTI Vittorio",
+  "lu_le": "2026-12-10T21:22:43Z",
+  "nb_coureurs": 24
+ },
+ "pages/s/scribante-pierre.html": {
+  "empreinte": "5c5ffa2929beb759",
+  "lastmod": "2026-12-09T23:32:08+01:00",
+  "lastmod_lu": "2026-12-09T23:32:08+01:00",
+  "libelle": "SCRIBANTE Pierre",
+  "lu_le": "2026-12-10T21:22:30Z",
+  "nb_coureurs": 2
+ },
+ "pages/s/scrutti-clodio-sdrigotti-romain.html": {
+  "empreinte": "14b2888a0e245327",
+  "lastmod": "2026-12-10T20:42:23+01:00",
+  "lastmod_lu": "2026-12-10T20:42:23+01:00",
+  "libelle": "SCRUTTI Clodio - SDRIGOTTI Romain",
+  "lu_le": "2026-12-10T21:22:40Z",
+  "nb_coureurs": 17
+ },
+ "pages/s/seabra-renato-sebhat-buzu.html": {
+  "empreinte": "a7fa5771d7e03493",
+  "lastmod": "2026-12-10T20:45:13+01:00",
+  "lastmod_lu": "2026-12-10T20:45:13+01:00",
+  "libelle": "SEABRA Renato - SEBHAT Buzu",
+  "lu_le": "2026-12-10T21:22:33Z",
+  "nb_coureurs": 32
  }
 }
