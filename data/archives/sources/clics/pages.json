@@ -25029,7 +25029,7 @@
   "nb_coureurs": 15
  },
  "pages/s/index-s.html": {
-  "lastmod": "2026-12-11T23:38:50+01:00"
+  "lastmod": "2026-12-12T23:27:58+01:00"
  },
  "pages/s/sa-bruno-saarinen-juho.html": {
   "empreinte": "310bfa91d711c2cf",
@@ -26278,5 +26278,21 @@
   "libelle": "SECCHUTTI - SECHERET Louis",
   "lu_le": "2026-12-12T21:04:13Z",
   "nb_coureurs": 17
+ },
+ "pages/s/sechet-sedano-robert.html": {
+  "empreinte": "974dc6b80ebd871d",
+  "lastmod": "2026-12-12T23:27:15+01:00",
+  "lastmod_lu": "2026-12-12T23:27:15+01:00",
+  "libelle": "SECHET - SEDANO Robert",
+  "lu_le": "2026-12-12T23:17:25Z",
+  "nb_coureurs": 32
+ },
+ "pages/s/sedard-alfred-seeldraeyers-tom.html": {
+  "empreinte": "2472588f4d54e70f",
+  "lastmod": "2026-12-12T23:26:02+01:00",
+  "lastmod_lu": "2026-12-12T23:26:02+01:00",
+  "libelle": "SEDARD Alfred - SEELDRAEYERS Tom",
+  "lu_le": "2026-12-12T23:17:22Z",
+  "nb_coureurs": 24
  }
 }
