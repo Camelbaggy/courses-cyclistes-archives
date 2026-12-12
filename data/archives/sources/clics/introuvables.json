@@ -46,5 +46,11 @@
   "essais": 2,
   "motif": "structure inconnue",
   "regle": 2
+ },
+ "pages/s/index-s.html": {
+  "dernier_essai": "2026-12-12T21:04:10Z",
+  "essais": 1,
+  "motif": "structure inconnue",
+  "regle": 2
  }
 }

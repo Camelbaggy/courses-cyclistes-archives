@@ -25028,6 +25028,9 @@
   "lu_le": "2026-11-19T08:50:53Z",
   "nb_coureurs": 15
  },
+ "pages/s/index-s.html": {
+  "lastmod": "2026-12-11T23:38:50+01:00"
+ },
  "pages/s/sa-bruno-saarinen-juho.html": {
   "empreinte": "310bfa91d711c2cf",
   "lastmod": "2026-09-08T22:53:28+02:00",
@@ -26259,5 +26262,21 @@
   "libelle": "SEABRA Renato - SEBHAT Buzu",
   "lu_le": "2026-12-10T21:22:33Z",
   "nb_coureurs": 32
+ },
+ "pages/s/sebico-oeral-secchiari-francesco.html": {
+  "empreinte": "3cf5919d45d6fa80",
+  "lastmod": "2026-12-11T23:34:25+01:00",
+  "lastmod_lu": "2026-12-11T23:34:25+01:00",
+  "libelle": "SEBICO Oeral - SECCHIARI Francesco",
+  "lu_le": "2026-12-12T21:04:17Z",
+  "nb_coureurs": 18
+ },
+ "pages/s/secchutti-secheret-louis.html": {
+  "empreinte": "edfdaed604041c9d",
+  "lastmod": "2026-12-11T23:37:09+01:00",
+  "lastmod_lu": "2026-12-11T23:37:09+01:00",
+  "libelle": "SECCHUTTI - SECHERET Louis",
+  "lu_le": "2026-12-12T21:04:13Z",
+  "nb_coureurs": 17
  }
 }
