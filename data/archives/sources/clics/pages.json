@@ -25029,6 +25029,7 @@
   "nb_coureurs": 15
  },
  "pages/s/index-s.html": {
+  "hors_sitemap": true,
   "lastmod": "2026-12-12T23:27:58+01:00"
  },
  "pages/s/sa-bruno-saarinen-juho.html": {
@@ -26294,5 +26295,37 @@
   "libelle": "SEDARD Alfred - SEELDRAEYERS Tom",
   "lu_le": "2026-12-12T23:17:22Z",
   "nb_coureurs": 24
+ },
+ "pages/s/seelhoff-gaston-segado-domingo.html": {
+  "empreinte": "53c1c3164d84afd3",
+  "lastmod": "2026-12-13T22:51:38+01:00",
+  "lastmod_lu": "2026-12-13T22:51:38+01:00",
+  "libelle": "SEELHOFF Gaston - SEGADO Domingo",
+  "lu_le": "2026-12-14T23:28:48Z",
+  "nb_coureurs": 11
+ },
+ "pages/s/segaert-alec-segaud-marius.html": {
+  "empreinte": "da9a9e8bf72ce334",
+  "lastmod": "2026-12-14T23:59:39+01:00",
+  "lastmod_lu": "2026-12-14T23:59:39+01:00",
+  "libelle": "SEGAERT Alec - SEGAUD Marius",
+  "lu_le": "2026-12-14T23:28:51Z",
+  "nb_coureurs": 22
+ },
+ "pages/s/segaux-segers-yvan.html": {
+  "empreinte": "f54325a78812f239",
+  "lastmod": "2026-12-14T23:48:18+01:00",
+  "lastmod_lu": "2026-12-14T23:48:18+01:00",
+  "libelle": "SEGAUX - SEGERS Yvan",
+  "lu_le": "2026-12-14T23:28:54Z",
+  "nb_coureurs": 19
+ },
+ "pages/s/segersall-alf-ove-seglietti-edouard.html": {
+  "empreinte": "7467683e9f388f5e",
+  "lastmod": "2026-12-14T23:51:45+01:00",
+  "lastmod_lu": "2026-12-14T23:51:45+01:00",
+  "libelle": "SEGERSÄLL Alf-Ove - SEGLIETTI Edouard",
+  "lu_le": "2026-12-14T23:28:45Z",
+  "nb_coureurs": 17
  }
 }
