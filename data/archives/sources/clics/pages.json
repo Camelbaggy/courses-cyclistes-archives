@@ -21073,15 +21073,63 @@
   "nb_coureurs": 22
  },
  "pages/m/michaudet-marcel-michee-gerard.html": {
-  "empreinte": "f4ef6dc5b58df639",
-  "lastmod": "2026-12-02T18:35:57+01:00",
-  "lastmod_lu": "2026-12-02T18:35:57+01:00",
+  "empreinte": "b87b20c66578dad4",
+  "lastmod": "2026-12-16T20:43:38+01:00",
+  "lastmod_lu": "2026-12-16T20:43:38+01:00",
   "libelle": "MICHAUDET Marcel - MICHEE Gérard",
-  "lu_le": "2026-12-03T05:37:33Z",
+  "lu_le": "2026-12-17T11:55:45Z",
   "nb_coureurs": 21
  },
  "pages/mf-mz/index-mf-mz.html": {
-  "lastmod": "2026-11-30T17:11:51+01:00"
+  "lastmod": "2026-12-17T00:09:16+01:00"
+ },
+ "pages/mf-mz/michel-benoit-michel-cyrille-1.html": {
+  "empreinte": "46c08116b7078785",
+  "lastmod": "2026-12-16T22:58:37+01:00",
+  "lastmod_lu": "2026-12-16T22:58:37+01:00",
+  "libelle": "MICHEL Benoît - MICHEL Cyrille",
+  "lu_le": "2026-12-17T11:55:51Z",
+  "nb_coureurs": 13
+ },
+ "pages/mf-mz/michel-daniel-michel-jerome.html": {
+  "empreinte": "399011fc79540f85",
+  "lastmod": "2026-12-16T23:15:08+01:00",
+  "lastmod_lu": "2026-12-16T23:15:08+01:00",
+  "libelle": "MICHEL Daniel - MICHEL Jérôme",
+  "lu_le": "2026-12-17T11:55:55Z",
+  "nb_coureurs": 27
+ },
+ "pages/mf-mz/michel-joanny-michel-philippe.html": {
+  "empreinte": "350621b035391746",
+  "lastmod": "2026-12-16T23:39:38+01:00",
+  "lastmod_lu": "2026-12-16T23:39:38+01:00",
+  "libelle": "MICHEL Joanny - MICHEL Philippe",
+  "lu_le": "2026-12-17T11:55:58Z",
+  "nb_coureurs": 25
+ },
+ "pages/mf-mz/michel-michel-benoit.html": {
+  "empreinte": "996783d307c4cf1b",
+  "lastmod": "2026-12-16T22:46:05+01:00",
+  "lastmod_lu": "2026-12-16T22:46:05+01:00",
+  "libelle": "MICHEL - MICHEL Antoine",
+  "lu_le": "2026-12-17T11:56:01Z",
+  "nb_coureurs": 50
+ },
+ "pages/mf-mz/michel-pierre.html": {
+  "empreinte": "35a12d33ee4732a3",
+  "lastmod": "2026-12-16T23:55:25+01:00",
+  "lastmod_lu": "2026-12-16T23:55:25+01:00",
+  "libelle": "MICHEL Pierre",
+  "lu_le": "2026-12-17T11:55:36Z",
+  "nb_coureurs": 3
+ },
+ "pages/mf-mz/michel-quentin-micheles.html": {
+  "empreinte": "fe00ed489d897f6d",
+  "lastmod": "2026-12-17T00:03:41+01:00",
+  "lastmod_lu": "2026-12-17T00:03:41+01:00",
+  "libelle": "MICHEL Quentin - MICHELES",
+  "lu_le": "2026-12-17T11:55:39Z",
+  "nb_coureurs": 24
  },
  "pages/q-r/-rault-anthony-rault-dominique.html": {
   "empreinte": "fe18cb05f2d22676",
@@ -26233,12 +26281,12 @@
   "nb_coureurs": 24
  },
  "pages/s/scotti-fausto-scrivanti-vittorio.html": {
-  "empreinte": "a01c519005b3cc6c",
-  "lastmod": "2026-12-15T19:18:15+01:00",
-  "lastmod_lu": "2026-12-15T19:18:15+01:00",
+  "empreinte": "fbdc149a2bc840e2",
+  "lastmod": "2026-12-16T20:13:08+01:00",
+  "lastmod_lu": "2026-12-16T20:13:08+01:00",
   "libelle": "SCOTTI Fausto - SCRIVANTI Vittorio",
-  "lu_le": "2026-12-16T01:35:09Z",
-  "nb_coureurs": 23
+  "lu_le": "2026-12-17T11:55:48Z",
+  "nb_coureurs": 22
  },
  "pages/s/scribante-pierre.html": {
   "empreinte": "9dd06c5bb0bcaae4",
@@ -26343,5 +26391,13 @@
   "libelle": "SEGUAPELLI Jean - SEGUIN Yanis",
   "lu_le": "2026-12-16T01:34:34Z",
   "nb_coureurs": 33
+ },
+ "pages/s/seguinot-thomas-segura-thomas.html": {
+  "empreinte": "883db0e63c3588fc",
+  "lastmod": "2026-12-16T20:50:44+01:00",
+  "lastmod_lu": "2026-12-16T20:50:44+01:00",
+  "libelle": "SEGUINOT Thomas - SEGURA Thomas",
+  "lu_le": "2026-12-17T11:55:42Z",
+  "nb_coureurs": 28
  }
 }
