@@ -17647,6 +17647,7 @@
  },
  "pages/m/-matthews-alan-matthews-michel.html": {
   "empreinte": "42d955554c043e42",
+  "hors_sitemap": true,
   "lastmod": "2026-10-05T19:33:49+02:00",
   "lastmod_lu": "2026-10-05T19:33:49+02:00",
   "libelle": "MATTHEWS Alan - MATTHEWS Michel",
@@ -17847,6 +17848,7 @@
  },
  "pages/m/-meier-meier-christian.html": {
   "empreinte": "ec1d2aa9360da0e1",
+  "hors_sitemap": true,
   "lastmod": "2026-10-19T19:26:40+02:00",
   "lastmod_lu": "2026-10-19T19:26:40+02:00",
   "libelle": "MEIER - MEIER Christian",
@@ -19736,6 +19738,14 @@
   "lu_le": "2026-11-19T07:47:44Z",
   "nb_coureurs": 16
  },
+ "pages/m/matthews-alan-matthews-michel.html": {
+  "empreinte": "42d955554c043e42",
+  "lastmod": "2026-12-17T14:24:30+01:00",
+  "lastmod_lu": "2026-12-17T14:24:30+01:00",
+  "libelle": "MATTHEWS Alan - MATTHEWS Michel",
+  "lu_le": "2026-12-18T11:38:03Z",
+  "nb_coureurs": 8
+ },
  "pages/m/mattioda-enzo-matton-jerome.html": {
   "empreinte": "f8ad21fab52ee5a8",
   "lastmod": "2026-10-14T18:41:23+02:00",
@@ -20191,6 +20201,14 @@
   "libelle": "MEHAYE Georges - MEIEHAEGE Filip",
   "lu_le": "2026-11-19T07:08:19Z",
   "nb_coureurs": 28
+ },
+ "pages/m/meier-meier-christian.html": {
+  "empreinte": "ec1d2aa9360da0e1",
+  "lastmod": "2026-12-17T14:06:11+01:00",
+  "lastmod_lu": "2026-12-17T14:06:11+01:00",
+  "libelle": "MEIER - MEIER Christian",
+  "lu_le": "2026-12-18T11:38:06Z",
+  "nb_coureurs": 9
  },
  "pages/m/meier-roland.html": {
   "empreinte": "8809a17dd36ae24d",
@@ -20937,11 +20955,11 @@
   "nb_coureurs": 34
  },
  "pages/m/meyer-albert-meyer-carl-charles.html": {
-  "empreinte": "04c2f39e6106d85f",
-  "lastmod": "2026-11-25T23:21:06+01:00",
-  "lastmod_lu": "2026-11-25T23:21:06+01:00",
+  "empreinte": "938dc03c58a09487",
+  "lastmod": "2026-12-17T14:21:19+01:00",
+  "lastmod_lu": "2026-12-17T14:21:19+01:00",
   "libelle": "MEYER Albert - MEYER Carl \"Charles\"",
-  "lu_le": "2026-11-26T15:49:12Z",
+  "lu_le": "2026-12-18T11:38:00Z",
   "nb_coureurs": 15
  },
  "pages/m/meyer-charles-meyer-max.html": {
@@ -21081,6 +21099,7 @@
   "nb_coureurs": 21
  },
  "pages/mf-mz/index-mf-mz.html": {
+  "hors_sitemap": true,
   "lastmod": "2026-12-17T00:09:16+01:00"
  },
  "pages/mf-mz/michel-benoit-michel-cyrille-1.html": {
@@ -21130,6 +21149,46 @@
   "libelle": "MICHEL Quentin - MICHELES",
   "lu_le": "2026-12-17T11:55:39Z",
   "nb_coureurs": 24
+ },
+ "pages/mf-mz/michelet-michelino-barthelemy.html": {
+  "empreinte": "6ead0c5c5eccb62a",
+  "lastmod": "2026-12-17T23:28:42+01:00",
+  "lastmod_lu": "2026-12-17T23:28:42+01:00",
+  "libelle": "MICHELET - MICHELINO Barthélémy",
+  "lu_le": "2026-12-18T11:38:12Z",
+  "nb_coureurs": 25
+ },
+ "pages/mf-mz/michelix-roland-michely-max.html": {
+  "empreinte": "120aa334d09cca5b",
+  "lastmod": "2026-12-17T23:40:45+01:00",
+  "lastmod_lu": "2026-12-17T23:40:45+01:00",
+  "libelle": "MICHELIX Roland - MICHELY Max",
+  "lu_le": "2026-12-18T11:38:10Z",
+  "nb_coureurs": 25
+ },
+ "pages/mf-mz/micheneau-michieletto-kevin.html": {
+  "empreinte": "50bae3c76eb9fdba",
+  "lastmod": "2026-12-17T23:45:47+01:00",
+  "lastmod_lu": "2026-12-17T23:45:47+01:00",
+  "libelle": "MICHENEAU - MICHIELETTO Kévin",
+  "lu_le": "2026-12-18T11:38:15Z",
+  "nb_coureurs": 14
+ },
+ "pages/mf-mz/michiels-harry-michielsen-thor.html": {
+  "empreinte": "b8a46a73ae4bf92e",
+  "lastmod": "2026-12-18T10:56:23+01:00",
+  "lastmod_lu": "2026-12-18T10:56:23+01:00",
+  "libelle": "MICHIELS Harry - MICHIELSEN Thor",
+  "lu_le": "2026-12-18T11:38:19Z",
+  "nb_coureurs": 13
+ },
+ "pages/mf-mz/michiels-michiels-guillaume.html": {
+  "empreinte": "06d579cfb2c33aba",
+  "lastmod": "2026-12-17T23:55:43+01:00",
+  "lastmod_lu": "2026-12-17T23:55:43+01:00",
+  "libelle": "MICHIELS - MICHIELS Guillaume",
+  "lu_le": "2026-12-18T11:37:54Z",
+  "nb_coureurs": 10
  },
  "pages/q-r/-rault-anthony-rault-dominique.html": {
   "empreinte": "fe18cb05f2d22676",
@@ -26281,12 +26340,12 @@
   "nb_coureurs": 24
  },
  "pages/s/scotti-fausto-scrivanti-vittorio.html": {
-  "empreinte": "fbdc149a2bc840e2",
-  "lastmod": "2026-12-16T20:13:08+01:00",
-  "lastmod_lu": "2026-12-16T20:13:08+01:00",
+  "empreinte": "484c77816c0abeef",
+  "lastmod": "2026-12-17T18:50:09+01:00",
+  "lastmod_lu": "2026-12-17T18:50:09+01:00",
   "libelle": "SCOTTI Fausto - SCRIVANTI Vittorio",
-  "lu_le": "2026-12-17T11:55:48Z",
-  "nb_coureurs": 22
+  "lu_le": "2026-12-18T11:37:56Z",
+  "nb_coureurs": 20
  },
  "pages/s/scribante-pierre.html": {
   "empreinte": "9dd06c5bb0bcaae4",
