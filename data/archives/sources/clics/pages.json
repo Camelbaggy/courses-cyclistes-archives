@@ -8649,11 +8649,11 @@
   "nb_coureurs": 17
  },
  "pages/g/garcia-ignacio-garcia-ivan.html": {
-  "empreinte": "a570cf5c293d0f61",
-  "lastmod": "2026-04-09T18:52:37+02:00",
-  "lastmod_lu": "2026-04-09T18:52:37+02:00",
+  "empreinte": "ffce0f8e18c3ec6b",
+  "lastmod": "2026-12-19T09:48:12+01:00",
+  "lastmod_lu": "2026-12-19T09:48:12+01:00",
   "libelle": "GARCÍA Ignacio - GARCÍA Iván",
-  "lu_le": "2026-11-19T08:39:00Z",
+  "lu_le": "2026-12-19T11:00:43Z",
   "nb_coureurs": 6
  },
  "pages/g/garcia-j-garcia-jean-michel.html": {
@@ -9769,11 +9769,11 @@
   "nb_coureurs": 22
  },
  "pages/g/ghisquiere-raphael-ghyssels-leander.html": {
-  "empreinte": "7cef7eb63278d316",
-  "lastmod": "2026-04-26T14:15:57+02:00",
-  "lastmod_lu": "2026-04-26T14:15:57+02:00",
+  "empreinte": "5fbb4d044cc215ff",
+  "lastmod": "2026-12-18T18:37:09+01:00",
+  "lastmod_lu": "2026-12-18T18:37:09+01:00",
   "libelle": "GHISQUIERE Raphael - GHYSSELS Leander",
-  "lu_le": "2026-11-19T06:17:19Z",
+  "lu_le": "2026-12-19T11:00:40Z",
   "nb_coureurs": 25
  },
  "pages/g/giabbecucci-federico-giacobbe-paolo.html": {
@@ -21190,6 +21190,46 @@
   "lu_le": "2026-12-18T11:37:54Z",
   "nb_coureurs": 10
  },
+ "pages/mf-mz/michilin-giovanni-jean-michon-raymond.html": {
+  "empreinte": "c6a850382228ccdb",
+  "lastmod": "2026-12-18T22:55:39+01:00",
+  "lastmod_lu": "2026-12-18T22:55:39+01:00",
+  "libelle": "MICHILIN Giovanni \"Jean\" - MICHON Raymond",
+  "lu_le": "2026-12-19T11:00:53Z",
+  "nb_coureurs": 23
+ },
+ "pages/mf-mz/michonneau-eric-mickevicius-matas.html": {
+  "empreinte": "b318c4dcb70bbe21",
+  "lastmod": "2026-12-18T23:23:08+01:00",
+  "lastmod_lu": "2026-12-18T23:23:08+01:00",
+  "libelle": "MICHONNEAU Eric - MICKEVICIUS Matas",
+  "lu_le": "2026-12-19T11:00:57Z",
+  "nb_coureurs": 15
+ },
+ "pages/mf-mz/mickiewicz-jacek-midavaine-serge.html": {
+  "empreinte": "4f1cc0dd32f78447",
+  "lastmod": "2026-12-18T23:30:19+01:00",
+  "lastmod_lu": "2026-12-18T23:30:19+01:00",
+  "libelle": "MICKIEWICZ Jacek - MIDAVAINE Serge",
+  "lu_le": "2026-12-19T11:00:49Z",
+  "nb_coureurs": 15
+ },
+ "pages/mf-mz/middelkamp-theo-middelton-tom.html": {
+  "empreinte": "bd3840c204806c75",
+  "lastmod": "2026-12-18T23:36:09+01:00",
+  "lastmod_lu": "2026-12-18T23:36:09+01:00",
+  "libelle": "MIDDELKAMP Theo - MIDDELTON Tom",
+  "lu_le": "2026-12-19T11:00:59Z",
+  "nb_coureurs": 7
+ },
+ "pages/mf-mz/midelet-alain-miekiewicks.html": {
+  "empreinte": "3d70236c9c9090d8",
+  "lastmod": "2026-12-18T23:44:59+01:00",
+  "lastmod_lu": "2026-12-18T23:44:59+01:00",
+  "libelle": "MIDELET Alain - MIEKIEWICKS",
+  "lu_le": "2026-12-19T11:00:33Z",
+  "nb_coureurs": 22
+ },
  "pages/q-r/-rault-anthony-rault-dominique.html": {
   "empreinte": "fe18cb05f2d22676",
   "lastmod": "2026-05-28T17:50:27+02:00",
@@ -26083,8 +26123,17 @@
   "lu_le": "2026-11-19T07:27:02Z",
   "nb_coureurs": 24
  },
+ "pages/s/schreck-schreiber-theo-1.html": {
+  "empreinte": "1cdd17201810dbd9",
+  "lastmod": "2026-12-18T18:27:04+01:00",
+  "lastmod_lu": "2026-12-18T18:27:04+01:00",
+  "libelle": "SCHRECK - SCHREIBER Theo",
+  "lu_le": "2026-12-19T11:00:46Z",
+  "nb_coureurs": 13
+ },
  "pages/s/schreck-schreiber-theo.html": {
   "empreinte": "5984ccf7cfff5891",
+  "hors_sitemap": true,
   "lastmod": "2026-11-18T20:25:45+01:00",
   "lastmod_lu": "2026-11-18T20:25:45+01:00",
   "libelle": "SCHRECK - SCHREIBER Theo",
@@ -26404,11 +26453,11 @@
   "nb_coureurs": 24
  },
  "pages/s/seelhoff-gaston-segado-domingo.html": {
-  "empreinte": "94a571cc63e06920",
-  "lastmod": "2026-12-15T18:42:39+01:00",
-  "lastmod_lu": "2026-12-15T18:42:39+01:00",
+  "empreinte": "7ab6c75f786bf67b",
+  "lastmod": "2026-12-18T19:22:44+01:00",
+  "lastmod_lu": "2026-12-18T19:22:44+01:00",
   "libelle": "SEELHOFF Gaston - SEGADO Domingo",
-  "lu_le": "2026-12-16T01:34:40Z",
+  "lu_le": "2026-12-19T11:00:36Z",
   "nb_coureurs": 11
  },
  "pages/s/segaert-alec-segaud-marius.html": {
