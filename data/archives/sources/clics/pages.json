@@ -5577,11 +5577,11 @@
   "nb_coureurs": 21
  },
  "pages/d/dufourcq-dufrasne-jonathan.html": {
-  "empreinte": "39d6b2d47426e0eb",
-  "lastmod": "2026-01-10T10:46:46+01:00",
-  "lastmod_lu": "2026-01-10T10:46:46+01:00",
+  "empreinte": "a770e7b718b912b2",
+  "lastmod": "2026-12-20T20:34:50+01:00",
+  "lastmod_lu": "2026-12-20T20:34:50+01:00",
   "libelle": "DUFOURCQ - DUFRASNE Jonathan",
-  "lu_le": "2026-11-19T07:23:09Z",
+  "lu_le": "2026-12-21T13:33:40Z",
   "nb_coureurs": 17
  },
  "pages/d/dufrene-dugau.html": {
@@ -10289,11 +10289,11 @@
   "nb_coureurs": 36
  },
  "pages/g/giulelli-orlando-giunti-massimo.html": {
-  "empreinte": "8cfdf841502d0585",
-  "lastmod": "2026-05-03T16:04:45+02:00",
-  "lastmod_lu": "2026-05-03T16:04:45+02:00",
+  "empreinte": "3ea12286cf8e8aaa",
+  "lastmod": "2026-12-20T20:39:33+01:00",
+  "lastmod_lu": "2026-12-20T20:39:33+01:00",
   "libelle": "GIULELLI Orlando - GIUNTI Massimo",
-  "lu_le": "2026-11-19T06:32:06Z",
+  "lu_le": "2026-12-21T13:33:36Z",
   "nb_coureurs": 19
  },
  "pages/g/giuponne-giosue-giusta-franck.html": {
@@ -20995,11 +20995,11 @@
   "nb_coureurs": 27
  },
  "pages/m/meytou-mickael-meyze-nicolas.html": {
-  "empreinte": "9d2935e8f2d6e5f0",
-  "lastmod": "2026-11-26T23:47:47+01:00",
-  "lastmod_lu": "2026-11-26T23:47:47+01:00",
+  "empreinte": "731caa7d7e72a374",
+  "lastmod": "2026-12-20T19:44:29+01:00",
+  "lastmod_lu": "2026-12-20T19:44:29+01:00",
   "libelle": "MEYTOU Mickaël - MEYZE Nicolas",
-  "lu_le": "2026-11-27T15:36:50Z",
+  "lu_le": "2026-12-21T13:33:42Z",
   "nb_coureurs": 7
  },
  "pages/m/meyzenq-mezais.html": {
@@ -21091,11 +21091,11 @@
   "nb_coureurs": 22
  },
  "pages/m/michaudet-marcel-michee-gerard.html": {
-  "empreinte": "b87b20c66578dad4",
-  "lastmod": "2026-12-16T20:43:38+01:00",
-  "lastmod_lu": "2026-12-16T20:43:38+01:00",
+  "empreinte": "16d8cb3d4a48205a",
+  "lastmod": "2026-12-20T19:41:06+01:00",
+  "lastmod_lu": "2026-12-20T19:41:06+01:00",
   "libelle": "MICHAUDET Marcel - MICHEE Gérard",
-  "lu_le": "2026-12-17T11:55:45Z",
+  "lu_le": "2026-12-21T13:33:33Z",
   "nb_coureurs": 21
  },
  "pages/mf-mz/index-mf-mz.html": {
@@ -21200,10 +21200,10 @@
  },
  "pages/mf-mz/michonneau-eric-mickevicius-matas.html": {
   "empreinte": "b318c4dcb70bbe21",
-  "lastmod": "2026-12-18T23:23:08+01:00",
-  "lastmod_lu": "2026-12-18T23:23:08+01:00",
+  "lastmod": "2026-12-20T23:10:14+01:00",
+  "lastmod_lu": "2026-12-20T23:10:14+01:00",
   "libelle": "MICHONNEAU Eric - MICKEVICIUS Matas",
-  "lu_le": "2026-12-19T11:00:57Z",
+  "lu_le": "2026-12-21T13:33:45Z",
   "nb_coureurs": 15
  },
  "pages/mf-mz/mickiewicz-jacek-midavaine-serge.html": {
@@ -21269,6 +21269,49 @@
   "libelle": "MIGNE - MIGNON Jean-Pierre",
   "lu_le": "2026-12-20T11:10:18Z",
   "nb_coureurs": 22
+ },
+ "pages/mf-mz/mignone-charles-miguet-henri-1.html": {
+  "empreinte": "2787142c9d829f32",
+  "lastmod": "2026-12-20T23:28:28+01:00",
+  "lastmod_lu": "2026-12-20T23:28:28+01:00",
+  "libelle": "MIGNONE Charles - MIGUET Henri",
+  "lu_le": "2026-12-21T13:33:52Z",
+  "nb_coureurs": 36
+ },
+ "pages/mf-mz/miguez-sergio-mihiere-lucien.html": {
+  "empreinte": "df0e202bb82f5d95",
+  "lastmod": "2026-12-20T23:55:32+01:00",
+  "lastmod_lu": "2026-12-20T23:55:32+01:00",
+  "libelle": "MIGUEZ Sergio - MIHIERE Lucien",
+  "lu_le": "2026-12-21T13:33:49Z",
+  "nb_coureurs": 16
+ },
+ "pages/mf-mz/mihiere-marcel-i-1929-1937.html": {
+  "empreinte": "50318fa1872c03b3",
+  "lastmod": "2026-12-21T00:07:13+01:00",
+  "lastmod_lu": "2026-12-21T00:07:13+01:00",
+  "libelle": "MIHIERE Marcel I (1929-1936)",
+  "lu_le": "2026-12-21T13:33:58Z",
+  "nb_coureurs": 1
+ },
+ "pages/mf-mz/mihiere-marcel-i-1937-1943.html": {
+  "lastmod": "2026-12-21T00:06:27+01:00"
+ },
+ "pages/mf-mz/mihiere-marcel-ii-miholjevic-hrvoje.html": {
+  "empreinte": "129949e643276375",
+  "lastmod": "2026-12-21T00:13:40+01:00",
+  "lastmod_lu": "2026-12-21T00:13:40+01:00",
+  "libelle": "MIHIERE Marcel II - MIHOLJEVIC Hrvoje",
+  "lu_le": "2026-12-21T13:33:55Z",
+  "nb_coureurs": 5
+ },
+ "pages/mf-mz/miholjevic-vladimir-mikayilzade-musa.html": {
+  "empreinte": "4e4db7b297480ea4",
+  "lastmod": "2026-12-21T00:17:55+01:00",
+  "lastmod_lu": "2026-12-21T00:17:55+01:00",
+  "libelle": "MIHOLJEVIC Vladimir - MIKAYILZADE Musa",
+  "lu_le": "2026-12-21T13:33:29Z",
+  "nb_coureurs": 20
  },
  "pages/q-r/-rault-anthony-rault-dominique.html": {
   "empreinte": "fe18cb05f2d22676",
