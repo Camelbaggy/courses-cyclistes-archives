@@ -37,12 +37,25 @@ jobs:
         with:
           path: archives
           ref: ${{ github.ref_name }}
+      - name: Checkout des données brutes (branche sources)
+        uses: actions/checkout@v4
+        with:
+          path: brut
+          ref: sources
       - name: Checkout du dépôt principal (code)
         uses: actions/checkout@v4
         with:
           repository: Camelbaggy/courses-cyclistes
           ref: main
           path: code
+      - name: Données brutes visibles à leur place habituelle
+        # main ne porte plus que sources/bdd_pre2009 ; liens propres à ce job, jamais commités
+        run: |
+          mkdir -p archives/data/archives/sources
+          for S in clics cqranking cyclingranking mdc museo thesports; do
+            if [ -e "archives/data/archives/sources/$S" ]; then echo "::error::sources/$S encore présent sur main"; exit 1; fi
+            ln -s "$GITHUB_WORKSPACE/brut/data/archives/sources/$S" "archives/data/archives/sources/$S"
+          done
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'

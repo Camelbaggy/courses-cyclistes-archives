@@ -8,6 +8,9 @@ Dépôt de **données** : `data/archives/` (saisons passées du dashboard des co
   Camelbaggy/courses-cyclistes : y modifier le code, pas ici.
 - **Ne jamais modifier `data/` à la main** (ni committer d'archives générées en local) : le workflow est seul auteur.
   Seuls les workflows (`archives.yml`, `wikidata.yml`, `thesports.yml`, `mdc.yml`, `cqranking.yml`, `museo.yml`, `cyclingranking.yml`, `clics.yml`, `veille.yml`, `battement.yml`, `.github/scripts/`) et README / CLAUDE.md se modifient ici.
+- **Branche `sources`** (23/12/2026) : `data/archives/sources/` de clics, cqranking, cyclingranking, mdc, museo et thesports (données brutes, ~307 Mo) n'est plus sur `main` : Pages publie `main`
+  et limite un site à 1 Go. Les 6 collectes lisent et écrivent la branche `sources` (checkout dans `brut/`, push `HEAD:sources`) ; `clics`, `museo` et `wikidata` la voient par des liens créés dans le job.
+  Seul `sources/bdd_pre2009/` (lu par la page et par `encyclopedie.py`) reste sur `main`. Ne jamais fusionner `sources` dans `main`, ni la supprimer.
 - `veille.yml` (toutes les heures, GitHub saute souvent les crons) relance `archives.yml` si aucun passage n'a démarré depuis 20 h
   (entre 23 h et 11 h UTC pendant la saison ; en intersaison, `collector.periode_de_courses` faux, à toute heure et dès 1 h sans passage
   s'il reste des saisons incomplètes) et `wikidata.yml` si aucun depuis 8 jours ; rien si un passage est en file ou en cours.

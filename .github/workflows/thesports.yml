@@ -2,7 +2,7 @@ name: the-sports.org (résultats avant 2009)
 
 # Collecte des résultats de courses sur route hommes d'avant 2009 sur the-sports.org (accord de l'éditeur, 18/11/2026,
 # crédit « the-sports.org ») : éditions (classements complets) puis fiches des coureurs (date de naissance). Écrit
-# data/archives/sources/thesports/ SEUL (courses.json, editions/, coureurs.json, etat.json, cache/ des calendriers). Le code
+# data/archives/sources/thesports/ SEUL (branche `sources`, hors du site publié) (courses.json, editions/, coureurs.json, etat.json, cache/ des calendriers). Le code
 # (thesports.py) vient du dépôt Camelbaggy/courses-cyclistes (branche main, checkout dans code/) : fusionner là-bas avant
 # de relancer ici. Hôte différent de DataRide et de Wikidata : peut tourner en parallèle de archives.yml et wikidata.yml
 # (groupe de concurrence propre). 2,2 s entre deux requêtes, jamais deux passages en même temps.
@@ -37,6 +37,11 @@ jobs:
         with:
           path: archives
           ref: ${{ github.ref_name }}
+      - name: Checkout des données brutes (branche sources)
+        uses: actions/checkout@v4
+        with:
+          path: brut
+          ref: sources
       - name: Checkout du dépôt principal (code)
         uses: actions/checkout@v4
         with:
@@ -55,11 +60,11 @@ jobs:
           echo "Budget : ${BUDGET} min"
           echo "BUDGET=$BUDGET" >> "$GITHUB_ENV"
           cd code
-          timeout $((BUDGET + 10))m python thesports.py --sortie "$GITHUB_WORKSPACE/archives/data/archives/sources/thesports" --budget-min "$BUDGET"
+          timeout $((BUDGET + 10))m python thesports.py --sortie "$GITHUB_WORKSPACE/brut/data/archives/sources/thesports" --budget-min "$BUDGET"
       - name: Commit des résultats
         # même si la collecte a échoué ou dépassé le délai : ce qui est écrit (fichiers écrits au fil de l'eau) est conservé
         if: ${{ !cancelled() }}
-        working-directory: archives
+        working-directory: brut
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -70,7 +75,7 @@ jobs:
           # Poussée robuste : en cas de course (relance, passage concurrent d'un autre workflow), on rebase (nos fichiers
           # l'emportent) et on réessaie, 5 fois au plus.
           for ESSAI in 1 2 3 4 5; do
-            if git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"; then
+            if git pull --rebase -X theirs origin sources && git push origin HEAD:sources; then
               PUSH_OK=1
               break
             fi
@@ -87,7 +92,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           BUDGET_ENTREE: ${{ inputs.budget }}
         run: |
-          ETAT="archives/data/archives/sources/thesports/etat.json"
+          ETAT="brut/data/archives/sources/thesports/etat.json"
           RESTE=$(python -c "
           import json, sys
           try:

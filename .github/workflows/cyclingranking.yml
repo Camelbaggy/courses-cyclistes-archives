@@ -2,7 +2,7 @@ name: CyclingRanking (séries et calendriers 1869-2008)
 
 # Collecte de CyclingRanking (cyclingranking.com ; accord obtenu par le propriétaire, 19/11/2026, crédit « CyclingRanking ») : vue d'ensemble
 # des séries (/races) et calendriers annuels 1869-2008 (~141 requêtes, étoiles par édition, codes de challenge, vainqueur). Écrit
-# data/archives/sources/cyclingranking/ SEUL. Code : cyclingranking.py du dépôt Camelbaggy/courses-cyclistes (main : fusionner là-bas avant
+# data/archives/sources/cyclingranking/ SEUL (branche `sources`, hors du site publié). Code : cyclingranking.py du dépôt Camelbaggy/courses-cyclistes (main : fusionner là-bas avant
 # de lancer ici). Crawl-Delay 20 s respecté (21 s entre requêtes : ~49 min pour tout), un seul passage à la fois. Se relance tant que
 # etat.json annonce du travail ET que le passage a changé des fichiers.
 on:
@@ -33,6 +33,11 @@ jobs:
         with:
           path: archives
           ref: ${{ github.ref_name }}
+      - name: Checkout des données brutes (branche sources)
+        uses: actions/checkout@v4
+        with:
+          path: brut
+          ref: sources
       - name: Checkout du dépôt principal (code)
         uses: actions/checkout@v4
         with:
@@ -51,11 +56,11 @@ jobs:
           echo "Budget : ${BUDGET} min"
           echo "BUDGET=$BUDGET" >> "$GITHUB_ENV"
           cd code
-          timeout $((BUDGET + 10))m python cyclingranking.py --sortie "$GITHUB_WORKSPACE/archives/data/archives/sources/cyclingranking" --budget-min "$BUDGET"
+          timeout $((BUDGET + 10))m python cyclingranking.py --sortie "$GITHUB_WORKSPACE/brut/data/archives/sources/cyclingranking" --budget-min "$BUDGET"
       - name: Commit des résultats
         # même si la collecte a échoué ou dépassé le délai : ce qui est écrit (fichiers écrits au fil de l'eau) est conservé
         if: ${{ !cancelled() }}
-        working-directory: archives
+        working-directory: brut
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -66,7 +71,7 @@ jobs:
           # Poussée robuste : en cas de course (relance, passage concurrent d'un autre workflow), on rebase (nos fichiers
           # l'emportent) et on réessaie, 5 fois au plus.
           for ESSAI in 1 2 3 4 5; do
-            if git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"; then
+            if git pull --rebase -X theirs origin sources && git push origin HEAD:sources; then
               PUSH_OK=1
               break
             fi
@@ -83,7 +88,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           BUDGET_ENTREE: ${{ inputs.budget }}
         run: |
-          ETAT="archives/data/archives/sources/cyclingranking/etat.json"
+          ETAT="brut/data/archives/sources/cyclingranking/etat.json"
           RESTE=$(python -c "
           import json, sys
           try:
