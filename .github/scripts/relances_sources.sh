@@ -3,14 +3,14 @@
 # le etat.json PUBLIÉ (API contents, pas le checkout du job) dit « termine: false », aucun passage n'est en file ou en
 # cours, et le dernier passage s'est TERMINÉ il y a au moins 60 min. Appelé par battement.yml seulement.
 # Environnement : REPO, GH_TOKEN. Surcharges facultatives : MAINTENANT (epoch), SOURCES (liste, défaut les 5),
-# SEUIL_SOURCES_MIN (défaut 60), BRANCHE_DONNEES (défaut main).
+# SEUIL_SOURCES_MIN (défaut 60), BRANCHE_DONNEES (défaut sources : données brutes hors de main).
 set -u
 RACINE=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 . "$RACINE/commun.sh"
 : "${REPO:?REPO manquant}"
 maintenant=${MAINTENANT:-$(date -u +%s)}
 seuil=${SEUIL_SOURCES_MIN:-60}
-branche=${BRANCHE_DONNEES:-main}
+branche=${BRANCHE_DONNEES:-sources}
 
 for src in ${SOURCES:-thesports mdc cqranking museo cyclingranking clics}; do
   wf="$src.yml"

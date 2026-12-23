@@ -1,7 +1,7 @@
 name: CQ Ranking (résultats 1999-2008 et fiches coureurs)
 
 # Collecte de CQ Ranking (cqranking.com ; accord obtenu par le propriétaire, 18/11/2026, crédit « CQ Ranking ») : résultats UCI 1999-2008
-# (places à points CQ) puis fiches coureurs (date de naissance, ID UCI). Écrit data/archives/sources/cqranking/ SEUL. Code : cqranking.py
+# (places à points CQ) puis fiches coureurs (date de naissance, ID UCI). Écrit data/archives/sources/cqranking/ SEUL (branche `sources`, hors du site publié). Code : cqranking.py
 # du dépôt Camelbaggy/courses-cyclistes (main). >= 2,6 s entre requêtes, un seul passage à la fois. Se relance tant que etat.json
 # annonce du travail ET que le passage a changé des fichiers.
 on:
@@ -32,6 +32,11 @@ jobs:
         with:
           path: archives
           ref: ${{ github.ref_name }}
+      - name: Checkout des données brutes (branche sources)
+        uses: actions/checkout@v4
+        with:
+          path: brut
+          ref: sources
       - name: Checkout du dépôt principal (code)
         uses: actions/checkout@v4
         with:
@@ -50,11 +55,11 @@ jobs:
           echo "Budget : ${BUDGET} min"
           echo "BUDGET=$BUDGET" >> "$GITHUB_ENV"
           cd code
-          timeout $((BUDGET + 10))m python cqranking.py --sortie "$GITHUB_WORKSPACE/archives/data/archives/sources/cqranking" --budget-min "$BUDGET"
+          timeout $((BUDGET + 10))m python cqranking.py --sortie "$GITHUB_WORKSPACE/brut/data/archives/sources/cqranking" --budget-min "$BUDGET"
       - name: Commit des résultats
         # même si la collecte a échoué ou dépassé le délai : ce qui est écrit (fichiers écrits au fil de l'eau) est conservé
         if: ${{ !cancelled() }}
-        working-directory: archives
+        working-directory: brut
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -65,7 +70,7 @@ jobs:
           # Poussée robuste : en cas de course (relance, passage concurrent d'un autre workflow), on rebase (nos fichiers
           # l'emportent) et on réessaie, 5 fois au plus.
           for ESSAI in 1 2 3 4 5; do
-            if git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"; then
+            if git pull --rebase -X theirs origin sources && git push origin HEAD:sources; then
               PUSH_OK=1
               break
             fi
@@ -82,7 +87,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           BUDGET_ENTREE: ${{ inputs.budget }}
         run: |
-          ETAT="archives/data/archives/sources/cqranking/etat.json"
+          ETAT="brut/data/archives/sources/cqranking/etat.json"
           RESTE=$(python -c "
           import json, sys
           try:

@@ -2,7 +2,7 @@ name: Clics sur le cyclisme (fiches de coureurs)
 
 # Collecte de Clics sur le cyclisme (clicssurlecyclisme.net ; accord du propriétaire du site, 19/11/2026, crédit « Clics sur le cyclisme ») :
 # fiches de coureurs (état civil, équipe de chaque saison, résultats bruts), pages découvertes par le sitemap.xml déclaré dans robots.txt
-# (robots.txt respecté), une page n'est relue que si son lastmod a changé. Écrit data/archives/sources/clics/ SEUL. Code : clics.py du
+# (robots.txt respecté), une page n'est relue que si son lastmod a changé. Écrit data/archives/sources/clics/ SEUL (branche `sources`, hors du site publié). Code : clics.py du
 # dépôt Camelbaggy/courses-cyclistes (main). >= 3,2 s entre requêtes, un seul passage à la fois. Se relance tant que etat.json annonce du
 # travail ET que le passage a changé des fichiers.
 on:
@@ -33,12 +33,25 @@ jobs:
         with:
           path: archives
           ref: ${{ github.ref_name }}
+      - name: Checkout des données brutes (branche sources)
+        uses: actions/checkout@v4
+        with:
+          path: brut
+          ref: sources
       - name: Checkout du dépôt principal (code)
         uses: actions/checkout@v4
         with:
           repository: Camelbaggy/courses-cyclistes
           ref: main
           path: code
+      - name: Données brutes visibles à leur place habituelle
+        # main ne porte plus que sources/bdd_pre2009 ; liens propres à ce job, jamais commités
+        run: |
+          mkdir -p archives/data/archives/sources
+          for S in clics cqranking cyclingranking mdc museo thesports; do
+            if [ -e "archives/data/archives/sources/$S" ]; then echo "::error::sources/$S encore présent sur main"; exit 1; fi
+            ln -s "$GITHUB_WORKSPACE/brut/data/archives/sources/$S" "archives/data/archives/sources/$S"
+          done
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
@@ -51,11 +64,11 @@ jobs:
           echo "Budget : ${BUDGET} min"
           echo "BUDGET=$BUDGET" >> "$GITHUB_ENV"
           cd code
-          timeout $((BUDGET + 10))m python clics.py --sortie "$GITHUB_WORKSPACE/archives/data/archives/sources/clics" --archives "$GITHUB_WORKSPACE/archives/data/archives" --budget-min "$BUDGET"
+          timeout $((BUDGET + 10))m python clics.py --sortie "$GITHUB_WORKSPACE/brut/data/archives/sources/clics" --archives "$GITHUB_WORKSPACE/archives/data/archives" --budget-min "$BUDGET"
       - name: Commit des résultats
         # même si la collecte a échoué ou dépassé le délai : ce qui est écrit (fichiers écrits au fil de l'eau) est conservé
         if: ${{ !cancelled() }}
-        working-directory: archives
+        working-directory: brut
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -66,7 +79,7 @@ jobs:
           # Poussée robuste : en cas de course (relance, passage concurrent d'un autre workflow), on rebase (nos fichiers
           # l'emportent) et on réessaie, 5 fois au plus.
           for ESSAI in 1 2 3 4 5; do
-            if git pull --rebase -X theirs origin "${GITHUB_REF_NAME}" && git push origin "HEAD:${GITHUB_REF_NAME}"; then
+            if git pull --rebase -X theirs origin sources && git push origin HEAD:sources; then
               PUSH_OK=1
               break
             fi
@@ -83,7 +96,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           BUDGET_ENTREE: ${{ inputs.budget }}
         run: |
-          ETAT="archives/data/archives/sources/clics/etat.json"
+          ETAT="brut/data/archives/sources/clics/etat.json"
           RESTE=$(python -c "
           import json, sys
           try:
